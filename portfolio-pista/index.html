@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Victor Bosch, game developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Victor Bosch, game developer in Barcelona. UI/UX and gameplay systems in Unity and C#. Five games, each with a small playable version of its core mechanic.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#games">Skip to the games</a>
+
+<header class="bar">
+  <a class="me" href="#top">Victor Bosch</a>
+  <nav aria-label="Main">
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+    <a href="cv.pdf">CV</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top" class="court">
+<section class="goal" aria-labelledby="name">
+  <div class="mouth">
+    <h1 id="name">Victor Bosch</h1>
+    <canvas id="goal" tabindex="0" role="application" aria-label="A futsal goal. Move with the pointer or the arrow keys to save what comes flying at it."></canvas>
+  </div>
+  <div class="zone">
+    <p class="role">Game developer in Barcelona. UI/UX and gameplay systems, in Unity.</p>
+    <div><p>I also play in goal at futsal, and it shows. In four of my five games something is coming at you, and your job is to stop it.</p>
+    <p class="open">Open to roles, remote or hybrid in Barcelona. <a href="cv.pdf">Download my CV</a></p></div>
+    <p class="tally" id="tally">Go on, get in goal. Move to save the shots.</p>
+  </div>
+</section>
+
+<div class="shelf" id="games">
+  <a class="case og on" href="#orbital-gambit"><span class="spine">Orbital Gambit</span><video src="media/orbital-gambit/cover.mp4" poster="media/orbital-gambit/cover.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
+  <a class="case ec" href="#egypt-commander"><span class="spine">Egypt Commander</span><video src="media/egypt-commander/cover.mp4" poster="media/egypt-commander/cover.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
+  <a class="case sd" href="#solar-drive"><span class="spine">Solar Drive</span><video src="media/solar-drive/cover.mp4" poster="media/solar-drive/cover.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
+  <a class="case pg" href="#potion-grabber"><span class="spine">Potion Grabber</span><video src="media/potion-grabber/round.mp4" poster="media/potion-grabber/cover.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
+  <a class="case bz" href="#bugzonia"><span class="spine">Bugzonia</span><video src="media/bugzonia/cover.mp4" poster="media/bugzonia/cover.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
+</div>
+
+<!-- ORBITAL GAMBIT -->
+<section class="game og" id="orbital-gambit" aria-labelledby="t-og">
+  <header class="head">
+    <div>
+      <h2 id="t-og"><span class="word-og">Orbital Gambit</span></h2>
+      <p class="pitch">A tower defense where the towers orbit. You fill the rings around a planet with satellites, then turn each ring to face the wave.</p>
+    </div>
+    <a class="btn" href="https://caeldeth1.itch.io/orbital-gambit">Play the full game on itch.io</a>
+  </header>
+  <div class="play p-og">
+    <div class="og-hud"><span class="chip" id="og-planet">Earth</span><span class="chip" id="og-wave">Wave 1</span><span class="hp"><i id="og-bar"></i></span><b id="og-hp">10 / 10</b></div>
+    <canvas id="rings" tabindex="0" role="application" aria-label="Mini Orbital Gambit. Keys 1 to 3 pick a ring, Q and E or the left and right arrows turn it."></canvas>
+    <div class="og-side" role="group" aria-label="Rings" id="og-list"></div>
+    <div class="og-ctl"><p id="og-say">Drag a ring until its satellites face the red arc.</p><div><button id="og-l">Turn left</button><button id="og-r">Turn right</button></div></div>
+  </div>
+  <div class="under">
+    <figure><video class="loop" src="media/orbital-gambit/orbital-gambit_hero-1080p.mp4" poster="media/orbital-gambit/orbital-gambit_hero-1080p_poster.jpg" width="1920" height="1080" muted loop playsinline preload="none" aria-label="Orbital Gambit gameplay"></video><figcaption>From the game: the last boss, Leviathan, on Neptune.</figcaption></figure>
+    <div>
+      <ul class="built">
+        <li>8 satellite types in 5 rarities, launched from a slot machine and merged to level up</li>
+        <li>6 planets with a rule of their own, 20 enemies, 3 bosses and an endless Deep Space mode</li>
+        <li>Online leaderboard, achievements and 3 languages</li>
+        <li>Players on itch.io found the start frustrating when their first random satellite couldn't attack. A new game now begins with a free Laser</li>
+      </ul>
+      <dl><div><dt>You protect</dt><dd>A planet</dd></div><div><dt>Made by</dt><dd>Me, solo</dd></div><div><dt>Built with</dt><dd>Unity 6, C#</dd></div><div><dt>Plays on</dt><dd>Windows and web, Android in progress</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<!-- EGYPT COMMANDER -->
+<section class="game ec" id="egypt-commander" aria-labelledby="t-ec">
+  <header class="head">
+    <div>
+      <h2 id="t-ec"><img src="assets/egypt/logo.webp" width="620" height="359" alt="Egypt Commander"></h2>
+      <p class="pitch">Aliens are coming for the Great Pyramid, and there are no towers to build. You lay the road they walk, piece by piece, and place your troops along it.</p>
+    </div>
+    <a class="btn" href="https://caeldeth1.itch.io/egypt-commander">Play the full game on itch.io</a>
+  </header>
+  <div class="play p-ec">
+    <canvas id="road" tabindex="0" role="application" aria-label="Mini Egypt Commander. Arrow keys choose a spot, R rotates the piece, Enter places it."></canvas>
+    <p class="speech" id="ec-say">Place the piece on a marked spot. Make the road to the pyramid as long as you can.</p>
+    <div class="ec-ctl"><div class="next"><canvas id="piece" width="240" height="170" role="img" aria-label="Next piece"></canvas></div><button class="gold" id="ec-rot"><img src="assets/egypt/rotate.png" alt="" width="28" height="28">Rotate</button><button class="gold" id="ec-new">Start over</button></div>
+  </div>
+  <div class="under">
+    <figure><video class="loop" src="media/egypt-commander/egypt-commander_wave.mp4" poster="media/egypt-commander/egypt-commander_wave_poster.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="Egypt Commander gameplay"></video><figcaption>From the game: holding wave 4.</figcaption></figure>
+    <div>
+      <ul class="built">
+        <li>Troop management, unit AI and resources, all driven by configurable data</li>
+        <li>Five troop types that level up during each run</li>
+        <li>Story, Hard, Very Hard and Endless modes, with an online leaderboard</li>
+      </ul>
+      <dl><div><dt>You protect</dt><dd>The Great Pyramid</dd></div><div><dt>Made by</dt><dd>Me, solo</dd></div><div><dt>Built with</dt><dd>Unity, C#</dd></div><div><dt>Plays on</dt><dd>Windows, Android and a web demo</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<!-- SOLAR DRIVE -->
+<section class="game sd" id="solar-drive" aria-labelledby="t-sd">
+  <header class="head">
+    <div>
+      <h2 id="t-sd">Solar Drive</h2>
+      <p class="pitch">Fly a ship between planets, moons and asteroids. Get close to one and the camera pulls back until all of it fits, beside its real data.</p>
+    </div>
+    <a class="btn" href="https://caeldeth1.itch.io/solar-drive">Play the full version on itch.io</a>
+  </header>
+  <div class="play p-sd">
+    <canvas id="solar" role="img" aria-label="A ship beside the chosen planet, with Earth at the same scale"></canvas>
+    <div class="compass" id="sd-nav" role="group" aria-label="Fly to a planet"></div>
+    <div class="info" aria-live="polite"><h3 id="sd-name">Saturn</h3><dl><div><dt>Equatorial radius</dt><dd id="sd-r"></dd></div><div><dt>Against Earth</dt><dd id="sd-e"></dd></div><div><dt>Distance from the Sun</dt><dd id="sd-d"></dd></div><div><dt>Sunlight arrives in</dt><dd id="sd-l"></dd></div></dl></div>
+    <p class="sd-note">Pick a planet on the compass to fly there. Sizes are to scale.</p>
+  </div>
+  <div class="under">
+    <figure><video class="loop" src="media/solar-drive/solar-drive_loop.mp4" poster="media/solar-drive/solar-drive_loop_poster.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="Solar Drive gameplay"></video><figcaption>From the game: past Jupiter and on to Saturn.</figcaption></figure>
+    <div>
+      <ul class="built">
+        <li>The Sun, 8 planets, major moons and the asteroid belt, using NASA and JPL data</li>
+        <li>A system map with route guidance and a compass</li>
+        <li>Keyboard, gamepad and touch, in Catalan, Spanish and English</li>
+      </ul>
+      <dl><div><dt>You protect</dt><dd>Nothing, this one is a calm flight</dd></div><div><dt>Made by</dt><dd>Me, solo</dd></div><div><dt>Built with</dt><dd>Unity, C#</dd></div><div><dt>Plays on</dt><dd>Windows, web and Android</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<div class="half" aria-hidden="true"></div>
+
+<!-- POTION GRABBER -->
+<section class="game pg" id="potion-grabber" aria-labelledby="t-pg">
+  <header class="head">
+    <div>
+      <h2 id="t-pg"><img src="assets/potion/logo.webp" width="620" height="546" alt="Potion Grabber"></h2>
+      <p class="pitch">An incremental game about grabbing potions as they fall, selling the haul and spending it all on getting better at grabbing.</p>
+    </div>
+    <a class="btn" href="https://caeldeth1.itch.io/potion-grabber">Play the full game on itch.io</a>
+  </header>
+  <div class="play p-pg">
+    <div class="shop">
+      <canvas id="potions" role="img" aria-label="Potions falling in the workshop. Tap one to grab it."></canvas>
+      <span class="timer" aria-hidden="true"><i id="pg-time"></i></span>
+      <span class="bag"><b id="pg-bag">0/5</b><i class="ic" style="--k:1"></i></span>
+      <div class="shop-mid"><p id="pg-sold">Grab the potions before they hit the table</p><button class="plank" id="pg-go">Start round</button></div>
+    </div>
+    <div class="treebox">
+      <div class="tree" id="tree" role="group" aria-label="Upgrade tree, 44 upgrades"></div>
+      <b class="coins"><i class="ic" style="--k:0"></i><span id="pg-coins">0</span></b>
+      <p id="pg-say" aria-live="polite">Play a round, then spend the coins here. Drag to look around the tree.</p>
+    </div>
+  </div>
+  <div class="under tall">
+    <figure><video class="loop" src="media/potion-grabber/round.mp4" poster="media/potion-grabber/round_poster.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="Potion Grabber gameplay"></video><figcaption>From the game: a round with every rarity unlocked.</figcaption></figure>
+    <div>
+      <ul class="built">
+        <li>An upgrade tree with 44 nodes in 4 branches. The one above has the same nodes, effects and prices as the game</li>
+        <li>The whole economy and its balancing, from potion rarities to prices</li>
+        <li>Upgrades stored as ScriptableObjects, so an effect can be reused and rebalanced without new code</li>
+      </ul>
+      <dl><div><dt>You protect</dt><dd>A table, from falling potions</dd></div><div><dt>Made by</dt><dd>Me, solo, in 3 months</dd></div><div><dt>Built with</dt><dd>Unity 6, C#</dd></div><div><dt>Plays on</dt><dd>PC, web and Android</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<!-- BUGZONIA -->
+<section class="game bz" id="bugzonia" aria-labelledby="t-bz">
+  <header class="head">
+    <div>
+      <h2 id="t-bz"><img src="assets/bugzonia/logo.webp" width="560" height="279" alt="Bugzonia"></h2>
+      <p class="pitch">Ants invade, termites defend, and the Amazon rainforest shrinks between them. A turn-based game for two, won by holding the most ground.</p>
+    </div>
+    <a class="btn" href="https://caeldeth1.itch.io/bugzonia">Play the full game on itch.io</a>
+  </header>
+  <div class="play p-bz">
+    <div class="bz-hud"><span class="leaf"><img src="assets/bugzonia/score-termite.webp" alt="Termites" width="300" height="155"><b id="bz-ai">2</b></span><span class="ball" id="bz-ball"><img src="assets/bugzonia/turn.webp" alt="" width="301" height="460"><b id="bz-turn">20</b></span><span class="leaf ant"><img src="assets/bugzonia/score-ant.webp" alt="Ants" width="300" height="153"><b id="bz-you">2</b></span></div>
+    <svg id="hex" role="group" aria-label="Hexagonal board"></svg>
+    <div class="bz-ctl"><p id="bz-say">You play the ants. Pick one of the lit tiles to move there and claim it.</p><button id="bz-new">Start over</button></div>
+  </div>
+  <div class="under">
+    <figure><video class="loop" src="media/bugzonia/bugzonia_loop.mp4" poster="media/bugzonia/bugzonia_loop_poster.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="Bugzonia gameplay"></video><figcaption>From the game: tiles changing hands.</figcaption></figure>
+    <div>
+      <ul class="built">
+        <li>UI and UX, from design to implementation in Unity</li>
+        <li>Optimization so it runs on phones and tablets</li>
+        <li>Technical art and production work within the team</li>
+      </ul>
+      <dl><div><dt>You protect</dt><dd>Your ground, from the other colony</dd></div><div><dt>Made by</dt><dd>Mossbyte, a team of 5 at LCI Barcelona</dd></div><div><dt>Built with</dt><dd>Unity, C#</dd></div><div><dt>Plays on</dt><dd>Android, PC and web</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>I design the game and write the code</h2>
+  <div>
+    <p>I studied game design at LCI Barcelona from 2021 to 2025, after two years of game development at CITM-UPC, where I learned C++. I've made most of my games alone, and Bugzonia in a team of five. Away from the screen, I'm a futsal goalkeeper.</p>
+    <p>I'm looking for a role in UI/UX, gameplay or systems design, remote or hybrid in Barcelona. I speak Spanish and Catalan natively, and advanced English.</p>
+    <p>Two smaller pieces: a <a href="https://caeldeth1.itch.io/battlepass-mockup">battle pass</a> designed in Figma and built in Unity, and <a href="https://caeldeth1.itch.io/balloon-fest">Balloon Fest</a>, an arcade game.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="zone far">
+  <button class="kick" id="ball" type="button" aria-label="Kick the ball"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="46" fill="#fbf7ea" stroke="#0d1a3a" stroke-width="6"/><g fill="#0d1a3a"><path d="M0-17 16-5 10 14-10 14-16-5Z"/><path d="M-13-44 13-44 9-33-9-33ZM40-22 46 2 35-2 31-13ZM30 34 8 45 12 33 22 26ZM-30 34-8 45-12 33-22 26ZM-40-22-46 2-35-2-31-13Z"/></g><path d="M0-17V-34M16-5 32-10M10 14 19 28M-10 14-19 28M-16-5-32-10" stroke="#0d1a3a" stroke-width="4"/></svg></button>
+  <p class="call" id="call" aria-live="polite">Your turn to shoot.</p>
+  <h2><a href="mailto:vbr084299@gmail.com">vbr084299@gmail.com</a></h2>
+  <p><a href="cv.pdf">Download my CV</a><a href="https://www.linkedin.com/in/victorboschcdeth/">LinkedIn</a><a href="https://caeldeth1.itch.io">itch.io</a><a href="https://github.com/victorbr2">GitHub</a></p>
+  </div>
+  <div class="behind"><div class="net"><canvas id="far" aria-hidden="true"></canvas></div>
+  <small>The playable pieces are small browser versions of one mechanic each, made for this page with the games' own art. The full games are on itch.io.</small></div>
+</section>
+</main>
+<script src="js/toys.js"></script>
+</body>
+</html>
