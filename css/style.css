@@ -239,7 +239,7 @@ figcaption{font-size:15px;margin-top:10px;color:var(--soft)}
 .under.tall{grid-template-columns:300px 1fr}
 
 .about{max-width:1336px;margin:auto;padding:128px var(--pad) 72px;display:grid;grid-template-columns:7fr 5fr;gap:48px}
-.about h2{font:900 clamp(58px,8vw,124px)/.86 Shoulders,sans-serif;text-wrap:balance}
+.about h2{font:900 clamp(58px,8vw,124px)/1 Shoulders,sans-serif;text-wrap:balance}
 .about p+p{margin-top:16px}
 .contact{padding:30px 0 0}
 .kick{display:block;width:76px;height:76px;margin:0 auto 14px;padding:0;border:0;background:none;border-radius:50%;transition:scale .15s}.kick:hover{scale:1.1}

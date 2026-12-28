@@ -357,8 +357,9 @@ function posts(c, w, h, p, far) {
     const each = back => { for (let q = 0; q < N * 2 - 1; q++) for (let x = 0; x < N; x++) { const y = q - x; if (inside(x, y) && (x < 2 || y < 2) === back) cell(x, y); } };
     aliens.forEach(a => { a.t += dt * 1.1; if (a.t >= a.p.length - 1) { const e = a.p[a.p.length - 1]; puffs.push({ x: e[0], y: e[1], t: 0 }); a.t = -1.2; } });
     const walkers = back => aliens.map(a => { if (a.t < 0) return null; const i = Math.floor(a.t), f = a.t - i, p = a.p[i], q = a.p[i + 1], dx = q[0] - p[0], dy = q[1] - p[1]; return { x: p[0] + dx * f, y: p[1] + dy * f, k: a.k, d: dy > 0 ? 0 : dx > 0 ? 1 : dy < 0 ? 2 : 3, h: Math.abs(Math.sin(a.t * 9)) * view[2] * .05 }; }).filter(a => a && (a.y < 2.5 && a.x < 5) === back).sort((a, b) => a.x + a.y - b.x - b.y).forEach(a => unit(c, a.x, a.y, a.k, a.d, a.h));
-    each(true); walkers(true); unit(c, 3.28, 2.16, 2, 2); unit(c, 3.72, 2.16, 3, 2);
+    each(true);
     if (ok(A.base)) { const [X, Y] = iso(3.5, 3.5), z = 2 * view[2] / AT, i = A.base; c.drawImage(i, X - i.naturalWidth * z / 2, Y - i.naturalHeight * z / 2, i.naturalWidth * z, i.naturalHeight * z); }
+    walkers(true); unit(c, 3.28, 2.3, 2, 2); unit(c, 3.72, 2.3, 3, 2); // on top of the base: it has no height at this gate to hide them
     each(false); unit(c, 3.28, 4.8, 3, 0); unit(c, 3.72, 4.8, 2, 0); walkers(false);
     puffs.forEach(p => { p.t += dt; const [X, Y] = iso(p.x, p.y); c.globalAlpha = Math.max(0, 1 - p.t / .4); c.strokeStyle = '#fff3de'; c.lineWidth = 4; c.beginPath(); c.arc(X, Y - hw * .3, hw * (.1 + p.t * .7), 0, TAU); c.stroke(); c.globalAlpha = 1; }); puffs = puffs.filter(p => p.t < .4);
   });
